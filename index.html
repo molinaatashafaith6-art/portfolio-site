@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atasha Faith Molina</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+}
+
+/* SECTION */
+.section {
+    height: 100vh;
+    scroll-snap-align: start;
+    position: relative;
+    display: flex;
+    justify-content: center;   /* CENTER HORIZONTALLY */
+    align-items: center;       /* CENTER VERTICALLY */
+    text-align: center;        /* CENTER TEXT */
+    color: white;
+}
+
+/* BACKGROUND IMAGE */
+.section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+    filter: brightness(0.6);
+}
+
+/* OVERLAY */
+.section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: -1;
+}
+
+/* CONTENT */
+.content {
+    max-width: 400px;
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff0050;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+/* WORKING IMAGE LINKS */
+.home::before {
+    background-image: url("https://picsum.photos/id/1011/1200/800");
+}
+
+.about::before {
+    background-image: url("https://picsum.photos/id/1005/1200/800");
+}
+
+.hobbies::before {
+    background-image: url("https://picsum.photos/id/1025/1200/800");
+}
+
+.talent::before {
+    background-image: url("https://picsum.photos/id/1015/1200/800");
+}
+
+.portfolio::before {
+    background-image: url("https://picsum.photos/id/1035/1200/800");
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: bold;
+}
+
+p {
+    margin-top: 10px;
+    font-size: clamp(18px, 3vw, 22px);
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="section home">
+    <div class="content">
+        <h1>Atasha Faith Molina</h1>
+        <p>BSIT South 3 - First Year</p>
+    </div>
+</section>
+
+<section class="section about">
+    <div class="content">
+        <h1>About Me</h1>
+        <p>An IT student who enjoys creativity and relaxing activities.</p>
+    </div>
+</section>
+
+<section class="section hobbies">
+    <div class="content">
+        <h1>Hobbies</h1>
+        <p>🎮 Online Games</p>
+        <p>💅 Nail Art</p>
+        <p>😴 Sleeping</p>
+    </div>
+</section>
+
+<section class="section talent">
+    <div class="content">
+        <h1>Talent</h1>
+        <p>🎤 Singing</p>
+        <p>💃 Dancing</p>
+    </div>
+</section>
+
+<section class="section portfolio">
+    <div class="content">
+        <h1>My Portfolio</h1>
+        <a href="Molinaa_Atasha_Portfolio.pptx" class="btn">View Portfolio</a>
+    </div>
+</section>
+
+</body>
+</html>
